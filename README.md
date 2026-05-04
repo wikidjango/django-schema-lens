@@ -1,7 +1,7 @@
 # django-schema-lens
 
 **Full visibility into your Django database schema — diffs, snapshots, audits and more.**
-
+[![PyPI version](https://badge.fury.io/py/django-schema-lens.svg)](https://pypi.org/project/django-schema-lens/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ---

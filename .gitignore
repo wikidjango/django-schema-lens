@@ -8,6 +8,7 @@ __pycache__/
 CLAUDE*.md
 RELEASE.md
 .claudeignore
+RELEASE-schema-lens.md
 
 # Testing
 .pytest_cache/
